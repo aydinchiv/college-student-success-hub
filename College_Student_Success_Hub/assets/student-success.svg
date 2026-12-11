@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
-<rect width="900" height="560" rx="28" fill="#14213d"/><circle cx="710" cy="120" r="85" fill="#fca311"/>
-<path d="M0 420 Q220 320 440 420 T900 390 V560 H0Z" fill="#23395d"/>
-<rect x="180" y="185" width="540" height="220" rx="12" fill="#f7f4ed"/>
-<path d="M150 190 L450 75 L750 190Z" fill="#fca311"/><rect x="410" y="300" width="80" height="105" fill="#14213d"/>
-<g fill="#14213d"><rect x="230" y="235" width="55" height="65"/><rect x="330" y="235" width="55" height="65"/><rect x="515" y="235" width="55" height="65"/><rect x="615" y="235" width="55" height="65"/></g>
-<text x="450" y="485" font-family="Arial" font-size="38" font-weight="bold" text-anchor="middle" fill="#fff">LEARN • GROW • SUCCEED</text>
-</svg>
